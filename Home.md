@@ -14,7 +14,7 @@ As a private bot, N.E.B.U.L.A. is not available for public use. The Project G re
 <h2>Overview</h2>
 N.E.B.U.L.A. provides:
 <ul>
-<li>Clash of Clans API Connectivity using [coc.py](https://github.com/mathsman5133/coc.py)</li>
+<li>Clash of Clans API Connectivity using <a href="https://github.com/mathsman5133/coc.py">coc.py</a></li>
 <li>Data Tracking (and Storage) for Players and Clans</li>
 <li>User Commands in Discord</li>
 </ul>
@@ -37,7 +37,7 @@ N.E.B.U.L.A. distinguishes Clans in several categories. Categories are not mutua
 | War League Clan | A Clan that has been enabled for Clan War Leagues. | <ul><li>Available for selection and rostering in the CWL module.</li></ul> |
 | Regular Clan | All other Clans. | n/a |
 
-<h3>Clan Event Management</h3>
+<h3>Clan Events</h3>
 This section covers the tracking of in-game Clan Events: Clan Wars (classic & friendly), Clan War Leagues and Capital Raid Weekends. If events are not tracked, Stat/Performance Tracking and Event Reminders will not work.
 <br /><br />
 
@@ -51,4 +51,12 @@ This section covers the tracking of in-game Clan Events: Clan Wars (classic & fr
 **For Clan Wars and Clan War Leagues to be tracked, the Clan's War Log <u>MUST</u> be set to public.** To make use of these features, ensure that the Clan's War Log is set to public:<br /><br />
 <img width="500" src="https://i.imgur.com/yQQmLmm.jpg">
 
-<h3>Member Management</h3>
+<h3>Player Management</h3>
+Like Clans, Players are distinguished by category:
+
+| Category | Description | Enabled Fields & Features |
+| --- | --- | --- |
+| Clan Member | A Player registered to a Guild Clan as a full member. | <ul><li>Shows up in Clan Membership reports.</li><li>Able to be promoted/demoted.</li><li>Receives perks for Guild activity.</li><li>Receives linked Clan roles.</li></ul> |
+| Registered Player | A Player registered to a Discord User recognized by N.E.B.U.L.A.. | <ul><li>Shows up in user-related activity/commands.</li><li>May receive limited number of perks for Guild activity.</li></ul> |
+| Visiting Player | A non-Member Player currently in a Guild Clan. | <ul><li>Shows up in some membership reports.</li><li>May receive limited number of perks for Guild activity.</li></ul> |
+| Regular Player | All other Players. | n/a |
