@@ -53,6 +53,7 @@ This section covers the tracking of in-game Clan Events: Clan Wars (classic & fr
 
 <h3>Player Management</h3>
 Like Clans, Players are distinguished by category:
+<br /><br />
 
 | Category | Description | Enabled Fields & Features |
 | --- | --- | --- |
