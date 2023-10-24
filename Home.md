@@ -11,7 +11,6 @@ Codenamed _Project G_, N.E.B.U.L.A. is the official name of the custom Discord B
 
 As a private bot, N.E.B.U.L.A. is not available for public use. The Project G repo contains the code components unique to N.E.B.U.L.A., and is available under the [GNU GPL v3](https://www.gnu.org/licenses/gpl-3.0.en.html) license.
 
-<h2>Overview</h2>
 N.E.B.U.L.A. provides:
 <ul>
 <li>Clash of Clans API Connectivity using <a href="https://github.com/mathsman5133/coc.py">coc.py</a></li>
