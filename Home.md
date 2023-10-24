@@ -18,23 +18,41 @@ N.E.B.U.L.A. provides:
 <li>User Commands in Discord</li>
 </ul>
 
-<h3>Commands</h3>
+<h2>Commands</h2>
 Majority of commands are available in both text-based format and as application commands ("slash commands"). Slash commands provide more depth and ease of use compared to text commands.
 <br /><br />
 The sub-sections of this Wiki provide detailed documentation for specific Commands.
 <br /><br />
 The default prefix for text commands is <u>$</u>.
 
-<h3>Clan Management</h3>
+<h2>Clan Management</h2>
+Clans refer to unique in-game Clans, identified by their in-game Clan Tag.
+<br /><br />
 N.E.B.U.L.A. distinguishes Clans in several categories. Categories are not mutually exclusive, and a Clan typically will belong to more than one (e.g. a Guild Clan is also a Registered Clan, and is typically used as a War League Clan as well).
 <br /><br />
-
+The below category terminologies will be used throughout this Wiki.
+<br /><br />
+ 
 | Category | Description | Enabled Fields & Features |
 | --- | --- | --- |
 | Guild Clan | A Clan that has been conferred Guild status, being a full-member Clan of The Assassins Guild. | <ul><li>Single identified leader.</li><li>Promote/demote users in the Clan.</li><li>Custom Clan Description & Recruiting options.</li><li>Will show up in embedded Information & Application messages.</li></ul> |
 | Registered Clan | A Clan that has been registered with unique identifiers. | <ul><li>Custom abbreviation to identify the Clan.</li><li>Clan Link can be retrieved with `$abbreviation`.</li><li>Custom Emoji to identify the Clan.</li><li>Will show up in embedded Information & Application messages.</li></ul> |
 | War League Clan | A Clan that has been enabled for Clan War Leagues. | <ul><li>Available for selection and rostering in the CWL module.</li></ul> |
 | Regular Clan | All other Clans. | n/a |
+
+<h3>Clan Ranks</h3>
+N.E.B.U.L.A. will not recognize in-game ranks. Instead, N.E.B.U.L.A. has its own ranking system that applies rank roles by Discord User, regardless of the in-game status of that member. N.E.B.U.L.A.'s ranking system uses the same in-game ranks:
+<ul>
+<li>Leader</li>
+<li>Co-Leader</li>
+<li>Elder</li>
+<li>Member</li>
+</ul>
+
+For a rank to be legitimate, the Discord User must have at least <u>one</u> Clash Account that holds Clan Member status (see below on Member Management).
+
+<h3>Clan Links</h3>
+Clans can be linked to multiple Discord Servers. When linked, a Clan will have associated Discord Roles: Co-Leader, Elder, Member. Members with the respective Ranks will be assigned the associated roles. 
 
 <h3>Clan Events</h3>
 This section covers the tracking of in-game Clan Events: Clan Wars (classic & friendly), Clan War Leagues and Capital Raid Weekends. If events are not tracked, Stat/Performance Tracking and Event Reminders will not work.
@@ -50,8 +68,8 @@ This section covers the tracking of in-game Clan Events: Clan Wars (classic & fr
 **For Clan Wars and Clan War Leagues to be tracked, the Clan's War Log <u>MUST</u> be set to public.** To make use of these features, ensure that the Clan's War Log is set to public:<br /><br />
 <img width="500" src="https://i.imgur.com/yQQmLmm.jpg">
 
-<h3>Player Management</h3>
-Like Clans, Players are distinguished by category:
+<h2>Player Management</h2>
+Players refer to unique Clash Accounts, identified by their in-game Player Tag. Like Clans, Players are distinguished by category, and the below category terminologies will be used throughout this Wiki.
 <br /><br />
 
 | Category | Description | Enabled Fields & Features |
@@ -60,3 +78,32 @@ Like Clans, Players are distinguished by category:
 | Registered Player | A Player registered to a Discord User recognized by N.E.B.U.L.A.. | <ul><li>Shows up in user-related activity/commands.</li><li>May receive limited number of perks for Guild activity.</li></ul> |
 | Visiting Player | A non-Member Player currently in a Guild Clan. | <ul><li>Shows up in some membership reports.</li><li>May receive limited number of perks for Guild activity.</li></ul> |
 | Regular Player | All other Players. | n/a |
+
+<h2>Member Management</h2>
+Members refer to <i>persons</i>, rather than player accounts. A Member is typically represented by a Discord Account (by ID). Multiple Players can be linked to one Member, but a Member cannot be linked to more than one Player.
+<br /><br />
+Like Players and Clans, Members belong to various categories:
+<br /><br />
+
+| Category | Description | Enabled Fields & Features |
+| --- | --- | --- |
+| Clan Member | This Member has at least one Account with Clan Member status. | <ul><li>Receives Clan Member benefits.</li><li>Clan Roles will be synced.</li></ul> |
+| Guild Member | This Member is known by N.E.B.U.L.A.<br />(i.e. is in the servers that N.E.B.U.L.A. is in). | <ul><li>Able to use N.E.B.U.L.A. Commands.</li></ul> |
+| Unknown Member | A Member not known by N.E.B.U.L.A.. | n/a |
+
+<h2>Clan War Leagues (CWL)</h2>
+The Assassins Guild runs its own CWL system on an opt-in basis. Guild Clans can choose to participate in the Guild's CWL system, or run their own CWL. 
+
+When participating in CWL:
+<ul>
+<li>Members indicate a preferred League level that they wish to participate in.
+<li>Members who sign up for CWL are rostered into Clans within their preferred League level.
+<li>During the CWL week, members will have to move to their assigned CWL clans to participate in CWL.
+</ul>
+
+<h2>E.C.L.I.P.S.E.</h2>
+Otherwise known as an Extraordinarily Cool Looking, Interactive & Professional Search Engine, ECLIPSE is envisioned as a knowledge-base for everything Clash of Clans. 
+
+At this juncture, ECLIPSE only houses a War Base Vault. The War Base Vault is accessible to Clan Members.
+
+<h2>The Guild Bank</h2>
