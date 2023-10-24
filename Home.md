@@ -93,7 +93,7 @@ Like Players and Clans, Members belong to various categories:
 
 <h2>Clan War Leagues (CWL)</h2>
 The Assassins Guild runs its own CWL system on an opt-in basis. Guild Clans can choose to participate in the Guild's CWL system, or run their own CWL. 
-
+<br /><br />
 When participating in CWL:
 <ul>
 <li>Members indicate a preferred League level that they wish to participate in.
@@ -103,7 +103,7 @@ When participating in CWL:
 
 <h2>E.C.L.I.P.S.E.</h2>
 Otherwise known as an Extraordinarily Cool Looking, Interactive & Professional Search Engine, ECLIPSE is envisioned as a knowledge-base for everything Clash of Clans. 
-
+<br /><br />
 At this juncture, ECLIPSE only houses a War Base Vault. The War Base Vault is accessible to Clan Members.
 
 <h2>The Guild Bank</h2>
