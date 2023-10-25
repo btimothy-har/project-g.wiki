@@ -101,9 +101,33 @@ When participating in CWL:
 <li>During the CWL week, members will have to move to their assigned CWL clans to participate in CWL.
 </ul>
 
+This system provides Players with a CWL experience best aligned with their skill level.
+
 <h2>E.C.L.I.P.S.E.</h2>
 Otherwise known as an Extraordinarily Cool Looking, Interactive & Professional Search Engine, ECLIPSE is envisioned as a knowledge-base for everything Clash of Clans. 
 <br /><br />
 At this juncture, ECLIPSE only houses a War Base Vault. The War Base Vault is accessible to Clan Members.
 
 <h2>The Guild Bank</h2>
+Broadly speaking, the Guild Bank refers to the currency system and its associated rewards run by the Guild. Specifically for N.E.B.U.L.A., this refers to the set of bot features needed to run the Bank.
+
+<h3>Bank Accounts</h3>
+All Account Balances are global (i.e. they are shared across all Servers). N.E.B.U.L.A. provides the following Account types:
+<br /><br />
+
+| Account | Description | Identifier | Usable By | Transaction Logging? |
+| --- | --- | --- | --- | --- | 
+| Member Accounts | Individual user accounts. Users can spend their balances in the store. | Discord User ID | Discord User | No |
+| Clan Accounts | Balances available to Clan Leaders to use within their Clans. | Clan Tag | Clan Leader/Co-Leaders | Yes |
+| Global Accounts | Administrative accounts created for Guild purposes. | Admin ID | Bank Admins | Yes |
+
+<h3>Shop</h3>
+Unlike Bank Accounts, N.E.B.U.L.A. Shops are server-unique. Discord Servers using N.E.B.U.L.A. can create items for their server in the Store. N.E.B.U.L.A. provides the following item types:
+<br /><br />
+
+| Type | Description |
+| --- | --- |
+| Basic | An item that is added to a User's Inventory upon purchase. | 
+| Role | Assigns (or removes) an associated role. |
+| Random | Randomly provides an item from a selected list. |
+| Redeemable | An item that is added to a User's Inventory, and available for redemption. |
