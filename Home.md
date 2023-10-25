@@ -2,7 +2,7 @@
 <img width="300" height="300" src="https://i.imgur.com/Jvl69VC.jpg">
 </p>
 
-<h1>N.E.B.U.L.A.</h1>
+<h1>About N.E.B.U.L.A.</h1>
 <p align="center">
 <i><b>N</b>anotech <b>E</b>nhanced <b>B</b>ot <b>U</b>nit & <b>L</b>eader's <b>A</b>ssistant</i>
 </p>
@@ -18,14 +18,14 @@ N.E.B.U.L.A. provides:
 <li>User Commands in Discord</li>
 </ul>
 
-<h2>Commands</h2>
+<h1>Commands</h1>
 Majority of commands are available in both text-based format and as application commands ("slash commands"). Slash commands provide more depth and ease of use compared to text commands.
 <br /><br />
 The sub-sections of this Wiki provide detailed documentation for specific Commands.
 <br /><br />
 The default prefix for text commands is <u>$</u>.
 
-<h2>Clan Management</h2>
+<h1>Clan Management</h1>
 Clans refer to unique in-game Clans, identified by their in-game Clan Tag.
 <br /><br />
 N.E.B.U.L.A. distinguishes Clans in several categories. Categories are not mutually exclusive, and a Clan typically will belong to more than one (e.g. a Guild Clan is also a Registered Clan, and is typically used as a War League Clan as well).
@@ -68,7 +68,7 @@ This section covers the tracking of in-game Clan Events: Clan Wars (classic & fr
 **For Clan Wars and Clan War Leagues to be tracked, the Clan's War Log <u>MUST</u> be set to public.** To make use of these features, ensure that the Clan's War Log is set to public:<br /><br />
 <img width="500" src="https://i.imgur.com/yQQmLmm.jpg">
 
-<h2>Player Management</h2>
+<h1>Player Management</h1>
 Players refer to unique Clash Accounts, identified by their in-game Player Tag. Like Clans, Players are distinguished by category, and the below category terminologies will be used throughout this Wiki.
 <br /><br />
 
@@ -79,7 +79,7 @@ Players refer to unique Clash Accounts, identified by their in-game Player Tag. 
 | Visiting Player | A non-Member Player currently in a Guild Clan. | <ul><li>Shows up in some membership reports.</li><li>May receive limited number of perks for Guild activity.</li></ul> |
 | Regular Player | All other Players. | n/a |
 
-<h2>Member Management</h2>
+<h1>Member Management</h1>
 Members refer to <i>persons</i>, rather than player accounts. A Member is typically represented by a Discord Account (by ID). Multiple Players can be linked to one Member, but a Member cannot be linked to more than one Player.
 <br /><br />
 Like Players and Clans, Members belong to various categories:
@@ -91,7 +91,7 @@ Like Players and Clans, Members belong to various categories:
 | Guild Member | This Member is known by N.E.B.U.L.A.<br />(i.e. is in the servers that N.E.B.U.L.A. is in). | <ul><li>Able to use N.E.B.U.L.A. Commands.</li></ul> |
 | Unknown Member | A Member not known by N.E.B.U.L.A.. | n/a |
 
-<h2>Clan War Leagues (CWL)</h2>
+<h1>Clan War Leagues (CWL)</h1>
 The Assassins Guild runs its own CWL system on an opt-in basis. Guild Clans can choose to participate in the Guild's CWL system, or run their own CWL. 
 <br /><br />
 When participating in CWL:
@@ -103,12 +103,12 @@ When participating in CWL:
 
 This system provides Players with a CWL experience best aligned with their skill level.
 
-<h2>E.C.L.I.P.S.E.</h2>
+<h1>E.C.L.I.P.S.E.</h1>
 Otherwise known as an Extraordinarily Cool Looking, Interactive & Professional Search Engine, ECLIPSE is envisioned as a knowledge-base for everything Clash of Clans. 
 <br /><br />
 At this juncture, ECLIPSE only houses a War Base Vault. The War Base Vault is accessible to Clan Members.
 
-<h2>The Guild Bank</h2>
+<h1>The Guild Bank</h1>
 Broadly speaking, the Guild Bank refers to the currency system and its associated rewards run by the Guild. Specifically for N.E.B.U.L.A., this refers to the set of bot features needed to run the Bank.
 
 <h3>Bank Accounts</h3>
