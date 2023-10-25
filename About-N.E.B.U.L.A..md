@@ -2,7 +2,6 @@
 <img width="300" height="300" src="https://i.imgur.com/Jvl69VC.jpg">
 </p>
 
-<h1>N.E.B.U.L.A.</h1>
 <p align="center">
 <i><b>N</b>anotech <b>E</b>nhanced <b>B</b>ot <b>U</b>nit & <b>L</b>eader's <b>A</b>ssistant</i>
 </p>
