@@ -2,6 +2,8 @@ When using text commands, the global bot prefix is `$`. This may be overwritten 
 
 Optional parameters are indicated in _italics_.
 
+***
+
 ### player
 View Summary, Stats and Details for one or more Clash of Clans account(s).
 
