@@ -1,3 +1,5 @@
+When using text commands, the global bot prefix is `$`. This may be overwritten at the server level. Check with a server moderator/administrator if you are unsure.
+
 Optional parameters are indicated in _italics_.
 
 ### player
